@@ -184,7 +184,7 @@
 - Lambda with `map`
 - Squaring numbers using `map`
 
-## AI Coding
+## Day 52 - AI Coding Assistants
 
 - AI coding assistants
 - Code generation
