@@ -157,6 +157,13 @@
 - Global scope
 - Built-in scope
 
+## Day 10 - Return Multiple Values
+
+- Returning multiple values
+- Tuple unpacking
+- Total, percentage, and result calculation
+- Discount, GST, and final amount calculation
+
 ## Machine Learning
 
 - Linear Regression
