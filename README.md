@@ -184,6 +184,17 @@
 - Lambda with `map`
 - Squaring numbers using `map`
 
+## AI Coding
+
+- AI coding assistants
+- Code generation
+- Code completion
+- Prompting for code
+- Understanding AI-generated code
+- Testing AI-generated code
+- AI-assisted development workflow
+- Reviewing and verifying generated code
+
 ## Machine Learning
 
 - Linear Regression
