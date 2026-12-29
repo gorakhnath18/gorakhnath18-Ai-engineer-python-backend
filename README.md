@@ -164,6 +164,14 @@
 - Total, percentage, and result calculation
 - Discount, GST, and final amount calculation
 
+## Day 10 - Docstrings
+
+- Docstrings
+- Function documentation
+- Arguments section
+- Returns section
+- Accessing function documentation
+
 ## Machine Learning
 
 - Linear Regression
