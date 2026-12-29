@@ -141,6 +141,22 @@
 - Calculate age
 - Addition functions
 
+## Day 10 - Scope
+
+- Local variables
+- Global variables
+- Variable scope
+- Accessing variables inside functions
+- Accessing variables outside functions
+- Same variable names in different functions
+- Local and global variables with the same name
+- `global` keyword
+- LEGB rule
+- Local scope
+- Enclosing scope
+- Global scope
+- Built-in scope
+
 ## Machine Learning
 
 - Linear Regression
