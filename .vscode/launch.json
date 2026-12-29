@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/AI-engineer/python",
-      "program": "c:/AI-engineer/python/build/Debug/outDebug",
+      "cwd": "c:/AI-engineer/1python",
+      "program": "c:/AI-engineer/1python/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
