@@ -157,14 +157,14 @@
 - Global scope
 - Built-in scope
 
-## Day 10 - Return Multiple Values
+## Return Multiple Values
 
 - Returning multiple values
 - Tuple unpacking
 - Total, percentage, and result calculation
 - Discount, GST, and final amount calculation
 
-## Day 10 - Docstrings
+## Docstrings
 
 - Docstrings
 - Function documentation
