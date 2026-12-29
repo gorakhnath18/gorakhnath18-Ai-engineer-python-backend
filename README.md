@@ -172,6 +172,18 @@
 - Returns section
 - Accessing function documentation
 
+### Lambda Functions
+
+- Lambda functions
+- Normal and lambda function comparison
+- Lambda syntax
+- Lambda with arguments
+- Lambda without arguments
+- Conditional expressions in lambda
+- Sorting dictionaries with lambda
+- Lambda with `map`
+- Squaring numbers using `map`
+
 ## Machine Learning
 
 - Linear Regression
