@@ -49,3 +49,53 @@ Use a shallow copy when the object has no nested mutable objects, or when you wa
 
 Use a deep copy when you need the original and the copy to be independent, including their nested objects.
 """
+
+#error handling and debugging
+"""
+Programs can encounter problems while running. 
+Error handling helps a program respond to problems without stopping unexpectedly. 
+Debugging is the process of finding and fixing mistakes in code.
+"""
+
+#exceptions
+#An exception is an error that occurs while a program is running. For example, 
+# #dividing by zero causes a ZeroDivisionError.
+
+
+#number = 10 / 0
+
+#try and  except
+try:
+    number=int(input("enter a number: "))
+    result = 10/number
+    print(result)
+except ValueError:
+    print("please enter a whole numebr")
+except ZeroDivisionError:
+    print("The number cannot be zero.")
+finally:
+    print("finished")
+
+
+"""
+- try contains code that might cause an exception.
+- except handles a particular kind of exception.
+- Different exceptions can have different handlers.
+finally
+The finally block runs whether an exception happened or not. It is often used for cleanup work.
+
+"""
+#finally runs after the try and except blocks.
+
+#custom exception
+#A custom exception is an exception that we define for a particular situation in our program.
+class NegativeAgeError(Exception):
+    pass
+try:
+    age = -2
+
+    if age < 0:
+        raise NegativeAgeError("Age cannot be negative.")
+
+except NegativeAgeError as error:
+    print(error)
