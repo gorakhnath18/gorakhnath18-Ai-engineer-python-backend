@@ -184,6 +184,27 @@
 - Lambda with `map`
 - Squaring numbers using `map`
 
+## Day 11 - Iterators, Generators and Error Handling
+
+- Iterators
+- Iteration with `iter()` and `next()`
+- Generators
+- `yield`
+- Generator expressions
+- Shallow copy
+- Deep copy
+- Copying nested objects
+- Error handling
+- Debugging
+- Exceptions
+- `try`
+- `except`
+- `finally`
+- `ValueError`
+- `ZeroDivisionError`
+- Custom exceptions
+- `raise`
+
 ## Day 52 - AI Coding Assistants
 
 - AI coding assistants
